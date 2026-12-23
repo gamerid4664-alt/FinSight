@@ -1,7 +1,8 @@
+import 'dotenv/config'
 import express from 'express'
 import path from 'path'
 import { fileURLToPath } from 'url'
-import reportRoutes from './routes/reportRoutes'
+import reportRoutes from './routes/reportRoutes.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -17,5 +18,5 @@ app.use(express.static(path.join(__dirname, 'public'))) // automatically serves 
 app.use('/api', reportRoutes); // mount api routes
 
 app.listen(PORT, ()=>{
-    console.log('FinSight running at http://localhost:{PORT}')
+    console.log(`FinSight running at http://localhost:${PORT}`)
 })
