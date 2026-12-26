@@ -5,7 +5,7 @@ const ai = new GoogleGenAI({
 });
 
 const MODEL_CANDIDATES = [
-  process.env.GEMINI_MODEL || 'gemini-2.5-flash',
+  process.env.GEMINI_MODEL || 'gemini-3.5-flash',
   'gemini-helium',
 ];
 
